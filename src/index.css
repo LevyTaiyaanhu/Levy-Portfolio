@@ -1,1 +1,25 @@
 @import "tailwindcss";
+
+@theme {
+  --color-bg: #0a0f1f;
+  --color-card: #101a33;
+  --color-card-border: #1b2a4d;
+  --color-accent: #0ab4d6;
+  --color-accent-dark: #0891b2;
+  --color-muted: #8b97b3;
+  --font-sans: "Poppins", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: white;
+  font-family: var(--font-sans);
+}
+
+.glow-border {
+  border: 1px solid rgb(10 180 214 / 0.6);
+  box-shadow: 0 0 30px rgb(10 180 214 / 0.15), inset 0 0 30px rgb(10 180 214 / 0.05);
+}

@@ -1,7 +1,7 @@
 import { personalData } from "../data/personalData";
 import ProfileImage from "../components/ProfileImage";
 import SectionHeading from "../components/SectionHeading";
-import aboutImage from "../.././public/profile/about.pic.jpeg";
+const aboutImage = "/images/profile/about.pic.jpeg";
 
 export default function About() {
   return (
@@ -35,13 +35,16 @@ export default function About() {
             </div>
           </div>
           <div className="relative flex justify-center">
-            <div className="absolute -inset-1 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 blur opacity-20 animate-pulse" />
-            <ProfileImage
-              src={aboutImage}
-              alt={personalData.name}
-              size="large"
-              className="mx-auto"
-            />
+           <div className="relative mx-auto flex w-fit items-center justify-center">
+  <div className="absolute -inset-2 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 opacity-25 blur-md animate-pulse" />
+  <ProfileImage
+    src={aboutImage}
+    alt={personalData.name}
+    size="large"
+    className="relative mx-auto h-56 w-56 rounded-full object-cover object-top md:h-72 md:w-72"
+  />
+</div>
+          
           </div>
         </div>
       </div>

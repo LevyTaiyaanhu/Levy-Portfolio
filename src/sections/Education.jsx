@@ -3,17 +3,19 @@ import { educationData } from "../data/educationData";
 import ProfileImage from "../components/ProfileImage";
 import SectionHeading from "../components/SectionHeading";
 
+const educationImage = "/images/profile/education.jpeg";
+
 export default function Education() {
   return (
     <section id="education" className="pt-20 pb-24 px-6">
       <div className="max-w-6xl mx-auto">
-        <div className="flex flex-col lg:flex-row gap-12 items-start">
-          <div className="lg:w-1/3 flex-shrink-0">
+        <div className="flex flex-col lg:flex-row gap-12 items-center lg:items-start">
+          <div className="w-full lg:w-1/3 flex-shrink-0 flex justify-center lg:justify-start">
             <ProfileImage
-              src="/src/assets/hero.png"
+              src={educationImage}
               alt="Graduate"
-              size="medium"
-              className="mx-auto lg:mx-0"
+              size="large"
+              className="w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 object-cover object-top"
             />
           </div>
           <div className="flex-grow space-y-8">

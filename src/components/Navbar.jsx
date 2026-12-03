@@ -20,7 +20,7 @@ export default function Navbar() {
     <header className="fixed top-0 left-0 z-50 w-full border-b border-border bg-bg-primary/90 backdrop-blur-sm">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <a href="#home" className="flex items-center gap-2 text-sm font-extrabold tracking-wide text-text-primary">
-          PORTFOLIO<span className="text-accent">.</span>
+          Levy Taiyaanhu<span className="text-accent">.</span>
         </a>
 
         <ul className="hidden items-center gap-6 md:flex">

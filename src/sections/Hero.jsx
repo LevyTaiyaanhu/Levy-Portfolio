@@ -1,19 +1,26 @@
 import { motion } from "motion/react";
 import { Download } from "lucide-react";
 import { personalData } from "../data/personalData";
-import profileImage from "../.././public/profile/profile.pic.jpeg";
+
+const profileImage = "/images/profile/profile.pic.jpeg";
 
 export default function Hero() {
   return (
-    <section id="home" className="mx-auto grid max-w-6xl items-center gap-10 px-6 pt-32 pb-20 md:grid-cols-2">
+    <section
+      id="home"
+      className="mx-auto grid max-w-6xl items-center gap-10 px-6 pt-32 pb-20 md:grid-cols-2"
+    >
       <motion.div
         initial={{ opacity: 0, x: -40 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.6 }}
       >
         <h1 className="text-4xl font-bold md:text-5xl">
-          Hi, I&apos;m <span className="text-accent">{personalData.name.split(" ")[0]}</span>{" "}
-          <span className="inline-block origin-bottom-right animate-pulse">👋</span>
+          Hi, I&apos;m{" "}
+          <span className="text-accent">{personalData.name.split(" ")[0]}</span>{" "}
+          <span className="inline-block origin-bottom-right animate-pulse">
+            👋
+          </span>
         </h1>
         <p className="mt-4 max-w-md text-xs leading-relaxed text-text-secondary">
           {personalData.tagline}
@@ -42,11 +49,11 @@ export default function Hero() {
         transition={{ duration: 0.6, delay: 0.2 }}
         className="flex justify-center md:justify-end"
       >
-        <div className="flex h-64 w-64 items-center justify-center overflow-hidden rounded-[45%_55%_50%_50%/55%_45%_55%_45%] bg-accent shadow-[0_0_60px_rgb(10_180_214/0.35)] ring-4 ring-accent/30 md:h-72 md:w-72">
+        <div className="flex h-64 w-64 items-center justify-center overflow-hidden rounded-full shadow-[0_0_60px_rgb(10_180_214/0.35)] ring-4 ring-accent/30 sm:h-72 sm:w-72 lg:h-80 lg:w-80">
           <img
             src={profileImage}
-            alt={personalData.name}
-            className="h-full w-full object-cover"
+            alt="Full portrait"
+            className="h-full w-full object-cover object-top"
           />
         </div>
       </motion.div>

@@ -1,16 +1,16 @@
 export const educationData = [
   {
     id: 1,
-    degree: "Bachelor of Computer Science",
-    school: "University of Technology",
-    period: "2018 - 2022",
-    description: "Focused on software engineering, data structures, and algorithms.",
+    degree: "Software Engineering",
+    school: "Uncommon.org",
+    period: "2027",
+    description: "Currently developing practical skills in JavaScript, React, Python, Django, HTML, CSS and database development through hands-on projects and technical training.",
   },
   {
     id: 2,
     degree: "Advanced Web Development",
-    school: "Tech Institute",
-    period: "2017 - 2018",
+    school: "Uncommon.org",
+    period: "2027",
     description: "Specialized in frontend development and modern JavaScript frameworks.",
   },
 ];

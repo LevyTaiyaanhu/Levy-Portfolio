@@ -24,8 +24,8 @@ export default function Contact() {
                 {
                   icon: Phone,
                   label: "Phone",
-                  value: "+1 (555) 000-0000",
-                  href: "tel:+15550000000",
+                  value: "+263 718 326 962 / +263 788 780 412",
+                  href: "tel:+263718326962",
                 },
                 {
                   icon: MapPin,

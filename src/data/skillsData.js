@@ -7,4 +7,7 @@ export const skillsData = [
   { name: "TypeScript", level: 75 },
   { name: "Python", level: 70 },
   { name: "Git & GitHub", level: 85 },
+  { name: "RESTful APIs", level: 80 },
+  { name: "PostgreSQL", level: 90 },
+  { name: "Figma/UI Design", level: 70 },
 ];
